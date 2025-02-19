@@ -1,6 +1,7 @@
 Checks that the .github/workflows directory exists and it's not empty.
 
-Check Status
+## Check Status
+
 ✅ : .github/workflows directory exists
 
 ⚠ : .github/workflows directory exists but is empty.
